@@ -27,22 +27,24 @@ As software teams adopt autonomous AI agents to write and commit code, enterpris
 
 ## ⚡ Core Architecture & Moats
 
-```
-[ Developer / Rovo AI Agent ]
-             │
-             ▼
-┌──────────────────────────────────────────────┐
-│  Atlassian Forge Serverless Runtime          │
-│                                              │
-│  1. 15-Rule OWASP + Prompt Injection Scanner │  <-- <200ms linear pass
-│  2. Fail-Closed Zero-Trust Circuit Breaker   │  <-- Blocks PR merge instantly
-│  3. Model Context Protocol (MCP) Server      │  <-- Rovo agent toolcall safety
-│  4. SHA-256 Tamper-Evident Forensic Chain    │  <-- Cryptographic SOC2 receipt
-└──────────────────────────────────────────────┘
-             │
-      ┌──────┴──────┐
-      ▼             ▼
-[ Bitbucket PR ] [ Jira Issue Glance ]
+```mermaid
+flowchart LR
+    Dev["Developer / Atlassian Rovo Agent"] -->|PR Diff or Code Snippet| Forge["Atlassian Forge Serverless Runtime"]
+
+    subgraph Guard["Zero-Trust Security Pipeline (< 200ms)"]
+        direction TB
+        Scan["1. 15-Rule OWASP & Prompt Injection Scanner\n(src/scanner.js)"]
+        CB["2. Fail-Closed Circuit Breaker\n(src/circuit_breaker.js)"]
+        MCP["3. Official Atlassian MCP Server\n(src/mcp_server.js · JSON-RPC 2.0)"]
+        Audit["4. SHA-256 Tamper-Evident Audit Chain\n(src/audit_chain.js)"]
+        Scan --> CB --> Audit
+        MCP <--> Scan
+        MCP <--> Audit
+    end
+
+    Forge --> Guard
+    CB -->|BLOCKED: Secret / SQLi / Jailbreak| Halt["Halts PR Merge + HMAC Override Ticket"]
+    Audit -->|VERIFIED: Sealed Genesis-to-Tip Hash| Targets["Bitbucket PR & Jira Issue Glance"]
 ```
 
 1. **15 OWASP & Prompt Injection Rules (`src/scanner.js`):** Evaluates SQLi, eval, secrets, path traversal, ReDoS, and AI jailbreak attacks in a single linear pass.
