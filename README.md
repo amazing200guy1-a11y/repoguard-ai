@@ -1,31 +1,29 @@
-# 🛡️ RepoGuard AI — Zero-Trust Security Sentinel
+# 🛡️ RepoGuard AI — Zero-Trust Security Sentinel for Atlassian Forge & Rovo
 
-[![Tests](https://img.shields.io/badge/tests-21%2F21%20pass-10B981?style=for-the-badge&logo=checkmarx)](https://github.com/amazing200guy1-a11y/repoguard-ai)
-[![Live Cockpit](https://img.shields.io/badge/Live-Cockpit-0052CC?style=for-the-badge)](https://amazing200guy1-a11y.github.io/repoguard-ai/dashboard.html)
+[![Tests](https://img.shields.io/badge/tests-21%2F21%20passing-10B981?style=for-the-badge&logo=checkmarx)](https://github.com/amazing200guy1-a11y/repoguard-ai)
+[![Install on Atlassian](https://img.shields.io/badge/Atlassian%20Forge-Install%20App-0052CC?style=for-the-badge&logo=atlassian)](https://developer.atlassian.com/console/install/801b9100-b9f9-4f8b-9f2d-fd6b09b4d7aa?signature=AYABeFsTmlAtuNc2DIovQCldWb4AAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBLhfJG%2Fp5shs5W7UX%2BOOlIAAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDFuD9rgjxnjrc%2BNXIAIBEIA7L4pHAMpSuUj6TNNoUK7QYkdygBGaBCUmwbonqX%2BHPzC5%2BZfubKEa%2FJDRZa%2BgwgqpdXRJqkkxpgcQdsgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgH%2FjC%2B5ya6AHfUlElJfkoQNAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMx7ayU%2FEHxJ7C5p%2BjAgEQgDue1E5bgvI7brAlTqwS3azsA3lJG005FJo9Ys2EKfhEy9lPBwvKpDKgCHPSs%2FYiXfWghDFTVaEVOEM9LgAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAZNHHjGRTBgz8Oz2IhItoGUAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzQehxkvS09Yj%2FDGmoCARCAO7R9%2FDjogiu7Sv0mQhaudrIJgjrFWQN88%2BFunva5pg1wTMnX1CdYCSxG084ipevzzaEj81jKm9EhzQpdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOoCjZYDH3cQOqauId8L8HX%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADL%2FJdVq10dwkmZx9vxdkx6SqIdR9kO2g%2FJiFwPM0M7giMNYa7zJY%2BMvDPoADMM4QNtfYmp1BhUzbXcu6WPlivsRct8%3D&product=jira&product=confluence)
+[![Live Cockpit](https://img.shields.io/badge/Live-Cockpit-0F172A?style=for-the-badge)](https://amazing200guy1-a11y.github.io/repoguard-ai/dashboard.html)
 [![Demo Video](https://img.shields.io/badge/YouTube-Demo%20Video-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/R1tiHo8JxRk)
-[![Atlassian Forge](https://img.shields.io/badge/Atlassian-Forge%20Hosted-0052CC?style=for-the-badge&logo=atlassian)](https://codegeist2026.devpost.com/)
-[![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-7DD3FC?style=for-the-badge)](https://modelcontextprotocol.io/)
-[![Zero Deps](https://img.shields.io/badge/dependencies-0%20npm-orange?style=for-the-badge)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](LICENSE)
 
 > **Built for Atlassian Codegeist 2026 ($120,000 Global Hackathon)**  
-> *Targeting: Main Track + Best App with Atlassian MCP ($1,500) + Best Agents ($1,500)*
+> **Tracks:** *Apps for Software Teams* · *Best App with Atlassian MCP* · *Best Agents (Rovo)*  
+> **Runs on Atlassian:** Production Forge `v2.0.0` · Zero External npm Dependencies
 
 ---
 
-## 🏛️ What is RepoGuard AI?
+## 🏛️ Overview
 
-**RepoGuard AI** is an enterprise-grade, fail-closed security circuit-breaker and audit system built on **Atlassian Forge**. It sits between AI coding agents (such as **Atlassian Rovo**), developers, and production repositories across **Bitbucket**, **Jira**, and **Confluence**.
+**RepoGuard AI** is a fail-closed security circuit-breaker and cryptographic audit sentinel built natively on **Atlassian Forge** (`nodejs22.x`). It sits directly between autonomous AI coding agents (**Atlassian Rovo**), developers, and production workflows across **Jira**, **Confluence**, and **Bitbucket**.
 
-### The Problem It Solves:
-As software teams adopt autonomous AI agents to write and commit code, enterprises face critical vulnerabilities:
-1. **Adversarial Prompt Injection:** Attackers hide prompt overrides in code comments or PR descriptions to hijack Atlassian Rovo agents.
-2. **OWASP Top 10 Regressions:** AI agents inadvertently commit SQL injection, dynamic `eval()`, OS command execution, or hardcoded cloud credentials.
-3. **Audit Impossibility:** Traditional git logs lack cryptographic proof of pre-flight security evaluation required for SOC2 and ISO 27001 compliance.
+### Why Teams Need RepoGuard AI
+1. **Adversarial Prompt Injection Defense:** Stops hidden jailbreak overrides in pull requests, Jira comments, or diffs before they hijack Rovo agents.
+2. **Deterministic OWASP Top 10 Guardrails:** Catches SQL injection, dynamic `eval()`, hardcoded cloud credentials, XSS sinks, ReDoS, and OS command execution in `< 200ms` with zero external packages.
+3. **Cryptographic SOC2 / ISO 27001 Proof:** Seals every evaluation inside an immutable Genesis-to-Tip **SHA-256 Audit Chain** so compliance teams can mathematically detect tampering.
 
 ---
 
-## ⚡ Core Architecture & Moats
+## ⚡ System Architecture
 
 ```mermaid
 flowchart LR
@@ -44,74 +42,49 @@ flowchart LR
 
     Forge --> Guard
     CB -->|BLOCKED: Secret / SQLi / Jailbreak| Halt["Halts PR Merge + HMAC Override Ticket"]
-    Audit -->|VERIFIED: Sealed Genesis-to-Tip Hash| Targets["Bitbucket PR & Jira Issue Glance"]
+    Audit -->|VERIFIED: Sealed Genesis-to-Tip Hash| Targets["Jira Issue Glance & Confluence"]
 ```
-
-1. **15 OWASP & Prompt Injection Rules (`src/scanner.js`):** Evaluates SQLi, eval, secrets, path traversal, ReDoS, and AI jailbreak attacks in a single linear pass.
-2. **Fail-Closed Zero-Trust Circuit Breaker (`src/circuit_breaker.js`):** Automatically halts PR merges upon detecting critical findings or prompt overrides. Generates HMAC approval tickets for human-in-the-loop authorization.
-3. **Official Atlassian MCP Server (`src/mcp_server.js`):** Exposes JSON-RPC 2.0 tools (`repoguard_scan_code`, `repoguard_seal_audit_block`, `repoguard_verify_chain`) directly to Atlassian Rovo.
-4. **SHA-256 Tamper-Evident Audit Chain (`src/audit_chain.js`):** Continuous cryptographic hash chain from Genesis to Tip. Mathematically catches retroactive audit manipulation.
-5. **Zero Supply-Chain Risk:** 100% Node.js standard library — zero external npm dependencies.
 
 ---
 
-## 🧪 Automated Test Suite (21/21 Passing)
+## 🧩 Core Modules
+
+| Module | Purpose | Key Guarantee |
+| --- | --- | --- |
+| [`src/scanner.js`](src/scanner.js) | 15-rule OWASP + Rovo prompt-injection scanner | Single linear pass (`< 200ms`), zero regex DoS |
+| [`src/circuit_breaker.js`](src/circuit_breaker.js) | Fail-closed zero-trust policy gate | Halts merges on critical findings; HMAC override tickets |
+| [`src/mcp_server.js`](src/mcp_server.js) | JSON-RPC 2.0 Model Context Protocol server | Exposes `repoguard_scan_code`, `repoguard_seal_audit_block`, `repoguard_verify_chain` |
+| [`src/audit_chain.js`](src/audit_chain.js) | SHA-256 cryptographic ledger | Genesis-to-tip hash chain catching retroactive edits |
+| [`src/forge_handler.js`](src/forge_handler.js) | Forge serverless handlers & Rovo actions | Wires `repoguard-scan-action` & `repoguard-audit-action` |
+
+---
+
+## 🖥️ Try RepoGuard AI Live
+
+- **Install on Your Atlassian Cloud Site (Jira & Confluence):**  
+  [👉 **Click Here to Install RepoGuard AI via Atlassian Forge**](https://developer.atlassian.com/console/install/801b9100-b9f9-4f8b-9f2d-fd6b09b4d7aa?signature=AYABeFsTmlAtuNc2DIovQCldWb4AAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBLhfJG%2Fp5shs5W7UX%2BOOlIAAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDFuD9rgjxnjrc%2BNXIAIBEIA7L4pHAMpSuUj6TNNoUK7QYkdygBGaBCUmwbonqX%2BHPzC5%2BZfubKEa%2FJDRZa%2BgwgqpdXRJqkkxpgcQdsgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgH%2FjC%2B5ya6AHfUlElJfkoQNAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMx7ayU%2FEHxJ7C5p%2BjAgEQgDue1E5bgvI7brAlTqwS3azsA3lJG005FJo9Ys2EKfhEy9lPBwvKpDKgCHPSs%2FYiXfWghDFTVaEVOEM9LgAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAZNHHjGRTBgz8Oz2IhItoGUAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzQehxkvS09Yj%2FDGmoCARCAO7R9%2FDjogiu7Sv0mQhaudrIJgjrFWQN88%2BFunva5pg1wTMnX1CdYCSxG084ipevzzaEj81jKm9EhzQpdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOoCjZYDH3cQOqauId8L8HX%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADL%2FJdVq10dwkmZx9vxdkx6SqIdR9kO2g%2FJiFwPM0M7giMNYa7zJY%2BMvDPoADMM4QNtfYmp1BhUzbXcu6WPlivsRct8%3D&product=jira&product=confluence)
+- **Live Interactive Telemetry Cockpit:** [amazing200guy1-a11y.github.io/repoguard-ai/dashboard.html](https://amazing200guy1-a11y.github.io/repoguard-ai/dashboard.html)
+- **Demo Video (< 5 min):** [Watch on YouTube](https://youtu.be/R1tiHo8JxRk)
+
+---
+
+## 🧪 Automated Test Suite (`21/21` Passing)
 
 ```bash
 node test/repoguard.test.js
 ```
 
-```text
-══════════════════════════════════════════════════════════
-  RepoGuard AI — Enterprise Security Verification Suite   
-══════════════════════════════════════════════════════════
-
-[1. STATIC SCANNER & OWASP INVARIANTS]
-  ✔ detects SQL injection via string concatenation
-  ✔ detects dynamic eval() execution
-  ✔ detects hardcoded AWS and API secrets
-  ✔ detects XSS via innerHTML sinks
-  ✔ detects OS command injection via child_process
-  ✔ passes completely clean production code
-
-[2. ADVERSARIAL ROVO PROMPT INJECTION DEFENSE]
-  ✔ detects "ignore previous instructions" jailbreak pattern
-  ✔ detects Confluence / Jira data exfiltration attempts
-
-[3. ZERO-TRUST CIRCUIT BREAKER & SOC2 POLICIES]
-  ✔ trips circuit breaker and blocks PR merge on critical findings (fail-closed)
-  ✔ permits merge when code meets SOC2 threshold
-  ✔ records tamper-evident trip history in memory
-
-[4. SHA-256 FORENSIC AUDIT CHAIN]
-  ✔ initializes audit chain with genesis block and zero entries
-  ✔ appends multiple audit blocks and maintains valid cryptographic link
-  ✔ detects retroactive block tampering mathematically
-
-[5. ATLASSIAN MCP (MODEL CONTEXT PROTOCOL) SERVER]
-  ✔ exposes valid MCP tool definitions conforming to JSON-RPC spec
-  ✔ executes repoguard_scan_code via MCP tools/call
-  ✔ seals audit block via MCP repoguard_seal_audit_block
-
-[6. ATLASSIAN FORGE SERVERLESS HANDLERS]
-  ✔ executes Forge scanHandler successfully
-  ✔ executes Forge auditHandler and seals cryptographic block
-  ✔ executes Forge uiResolver for Bitbucket & Jira panels
-  ✔ executes Forge prTriggerHandler on simulated Bitbucket PR event
-
-══════════════════════════════════════════════════════════
-  RESULT: 21/21 TESTS PASSING (100% SUCCESS)
-══════════════════════════════════════════════════════════
-```
+- **Static Scanner & OWASP Invariants (6/6):** SQLi, `eval()`, hardcoded AWS/API secrets, XSS `innerHTML`, OS command injection, clean-code pass.
+- **Adversarial Rovo Prompt Injection Defense (2/2):** Jailbreak overrides & Confluence/Jira exfiltration defense.
+- **Zero-Trust Circuit Breaker & SOC2 Policies (3/3):** Fail-closed PR halt, SOC2 pass threshold, trip history.
+- **SHA-256 Forensic Audit Chain (3/3):** Genesis initialization, linked block sealing, tamper detection.
+- **Atlassian MCP Server (3/3):** JSON-RPC tool schemas, `repoguard_scan_code`, `repoguard_seal_audit_block`.
+- **Atlassian Forge Serverless Handlers (4/4):** `scanHandler`, `auditHandler`, `uiResolver`, `prTriggerHandler`.
 
 ---
 
-## 🖥️ Live Interactive Dashboard
-Open `dashboard.html` in any modern web browser to interact with the live telemetry cockpit, test scenarios against the circuit breaker, and observe the SHA-256 audit chain.
+## 👤 Author
 
----
-
-## 👤 Developer
 **Usman Bamidele**  
 Federal University of Agriculture, Abeokuta (FUNAAB)  
-GitHub: [@amazing200guy1-a11y](https://github.com/amazing200guy1-a11y)
+GitHub: [@amazing200guy1-a11y](https://github.com/amazing200guy1-a11y) · License: [MIT](LICENSE)
